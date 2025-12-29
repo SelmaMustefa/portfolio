@@ -1,0 +1,33 @@
+:root {
+  --main: #61dafb;
+  --dark: #0b1218;
+  --text-light: #e5e5e5;
+}
+
+ 
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  
+  }
+
+   
+  h1, h2, h3, h4, h5, h6,
+  .display-1, .display-2, .display-3, .display-4,
+  .lead,
+  .card-title,
+  .navbar-brand,
+  .fw-bold {
+    font-family: 'Poppins', sans-serif;
+  }
+  .card, section {
+  opacity: 0;
+}
+
+.nav-hover-grey {
+  color: grey !important;
+}
+
+.card {
+  transition: all 0.3s ease;
+}
+
